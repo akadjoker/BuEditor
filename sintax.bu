@@ -802,3 +802,5 @@ run_fsm(["start", "pause", "resume", "stop"]);
 
 print("");
 print("sintax.bu -- All BuLang features demonstrated!");
+
+

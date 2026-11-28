@@ -2104,6 +2104,7 @@ void TextEditor::RemoveLines(int aStart, int aEnd)
 			mState.mCursors[c].mInteractiveStart.mLine = targetLine;
 		}
 	}
+	mFoldRegionsDirty = true;
 }
 
 void TextEditor::DeleteRange(const Coordinates& aStart, const Coordinates& aEnd)
